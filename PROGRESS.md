@@ -1,8 +1,8 @@
 # Progress
 
-`[###...........................]` **9 / 85** topics (11%)
+`[###...........................]` **10 / 85** topics (12%)
 
-**Up next:** Prompt engineering basics (Prompt and Context Engineering)
+**Up next:** Zero-shot and few-shot prompting (Prompt and Context Engineering)
 
 ## 1. LLM Fundamentals (9 / 9)
 
@@ -18,9 +18,11 @@
 | 8 | Token pricing and cost | [Open](./01-LLM-Fundamentals/08-Token-pricing-and-cost/README.md) |
 | 9 | Training vs inference | [Open](./01-LLM-Fundamentals/09-Training-vs-inference/README.md) |
 
-## 2. Prompt and Context Engineering (0 / 7)
+## 2. Prompt and Context Engineering (1 / 7)
 
-_Coming soon..._
+| # | Topic | Notes |
+|--:|:------|:------|
+| 1 | Prompt engineering basics | [Open](./02-Prompt-and-Context-Engineering/01-Prompt-engineering-basics/README.md) |
 
 ## 3. Structured Output and Tool Calling (0 / 5)
 
