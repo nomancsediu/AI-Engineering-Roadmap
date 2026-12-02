@@ -1,8 +1,8 @@
 # Progress
 
-`[####..........................]` **12 / 85** topics (14%)
+`[####..........................]` **13 / 85** topics (15%)
 
-**Up next:** System prompts and roles (Prompt and Context Engineering)
+**Up next:** Prompt templates (Prompt and Context Engineering)
 
 ## 1. LLM Fundamentals (9 / 9)
 
@@ -18,13 +18,14 @@
 | 8 | Token pricing and cost | [Open](./01-LLM-Fundamentals/08-Token-pricing-and-cost/README.md) |
 | 9 | Training vs inference | [Open](./01-LLM-Fundamentals/09-Training-vs-inference/README.md) |
 
-## 2. Prompt and Context Engineering (3 / 7)
+## 2. Prompt and Context Engineering (4 / 7)
 
 | # | Topic | Notes |
 |--:|:------|:------|
 | 1 | Prompt engineering basics | [Open](./02-Prompt-and-Context-Engineering/01-Prompt-engineering-basics/README.md) |
 | 2 | Zero-shot and few-shot prompting | [Open](./02-Prompt-and-Context-Engineering/02-Zero-shot-and-few-shot-prompting/README.md) |
 | 3 | Chain-of-thought prompting | [Open](./02-Prompt-and-Context-Engineering/03-Chain-of-thought-prompting/README.md) |
+| 4 | System prompts and roles | [Open](./02-Prompt-and-Context-Engineering/04-System-prompts-and-roles/README.md) |
 
 ## 3. Structured Output and Tool Calling (0 / 5)
 
