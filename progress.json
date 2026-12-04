@@ -115,5 +115,14 @@
     "topic": "System prompts and roles",
     "path": "02-Prompt-and-Context-Engineering/04-System-prompts-and-roles",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-2-4"
+  },
+  {
+    "key": "2-5",
+    "module_index": 2,
+    "topic_index": 5,
+    "module": "Prompt and Context Engineering",
+    "topic": "Prompt templates",
+    "path": "02-Prompt-and-Context-Engineering/05-Prompt-templates",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-2-5"
   }
 ]
