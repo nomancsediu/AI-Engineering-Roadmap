@@ -1,8 +1,8 @@
 # Progress
 
-`[#####.........................]` **15 / 85** topics (18%)
+`[#####.........................]` **16 / 85** topics (19%)
 
-**Up next:** Prompt testing (Prompt and Context Engineering)
+**Up next:** Structured outputs and JSON mode (Structured Output and Tool Calling)
 
 ## 1. LLM Fundamentals (9 / 9)
 
@@ -18,7 +18,7 @@
 | 8 | Token pricing and cost | [Open](./01-LLM-Fundamentals/08-Token-pricing-and-cost/README.md) |
 | 9 | Training vs inference | [Open](./01-LLM-Fundamentals/09-Training-vs-inference/README.md) |
 
-## 2. Prompt and Context Engineering (6 / 7)
+## 2. Prompt and Context Engineering (7 / 7)
 
 | # | Topic | Notes |
 |--:|:------|:------|
@@ -28,6 +28,7 @@
 | 4 | System prompts and roles | [Open](./02-Prompt-and-Context-Engineering/04-System-prompts-and-roles/README.md) |
 | 5 | Prompt templates | [Open](./02-Prompt-and-Context-Engineering/05-Prompt-templates/README.md) |
 | 6 | Context engineering | [Open](./02-Prompt-and-Context-Engineering/06-Context-engineering/README.md) |
+| 7 | Prompt testing | [Open](./02-Prompt-and-Context-Engineering/07-Prompt-testing/README.md) |
 
 ## 3. Structured Output and Tool Calling (0 / 5)
 

@@ -133,5 +133,14 @@
     "topic": "Context engineering",
     "path": "02-Prompt-and-Context-Engineering/06-Context-engineering",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-2-6"
+  },
+  {
+    "key": "2-7",
+    "module_index": 2,
+    "topic_index": 7,
+    "module": "Prompt and Context Engineering",
+    "topic": "Prompt testing",
+    "path": "02-Prompt-and-Context-Engineering/07-Prompt-testing",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-2-7"
   }
 ]
