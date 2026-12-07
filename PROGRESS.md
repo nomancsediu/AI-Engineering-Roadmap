@@ -1,8 +1,8 @@
 # Progress
 
-`[#####.........................]` **16 / 85** topics (19%)
+`[######........................]` **17 / 85** topics (20%)
 
-**Up next:** Structured outputs and JSON mode (Structured Output and Tool Calling)
+**Up next:** Pydantic validation (Structured Output and Tool Calling)
 
 ## 1. LLM Fundamentals (9 / 9)
 
@@ -30,9 +30,11 @@
 | 6 | Context engineering | [Open](./02-Prompt-and-Context-Engineering/06-Context-engineering/README.md) |
 | 7 | Prompt testing | [Open](./02-Prompt-and-Context-Engineering/07-Prompt-testing/README.md) |
 
-## 3. Structured Output and Tool Calling (0 / 5)
+## 3. Structured Output and Tool Calling (1 / 5)
 
-_Coming soon..._
+| # | Topic | Notes |
+|--:|:------|:------|
+| 1 | Structured outputs and JSON mode | [Open](./03-Structured-Output-and-Tool-Calling/01-Structured-outputs-and-JSON-mode/README.md) |
 
 ## 4. Embeddings and Vector Databases (0 / 8)
 

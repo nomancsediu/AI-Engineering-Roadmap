@@ -142,5 +142,14 @@
     "topic": "Prompt testing",
     "path": "02-Prompt-and-Context-Engineering/07-Prompt-testing",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-2-7"
+  },
+  {
+    "key": "3-1",
+    "module_index": 3,
+    "topic_index": 1,
+    "module": "Structured Output and Tool Calling",
+    "topic": "Structured outputs and JSON mode",
+    "path": "03-Structured-Output-and-Tool-Calling/01-Structured-outputs-and-JSON-mode",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-3-1"
   }
 ]
