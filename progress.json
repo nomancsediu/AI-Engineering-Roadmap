@@ -160,5 +160,14 @@
     "topic": "Pydantic validation",
     "path": "03-Structured-Output-and-Tool-Calling/02-Pydantic-validation",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-3-2"
+  },
+  {
+    "key": "3-3",
+    "module_index": 3,
+    "topic_index": 3,
+    "module": "Structured Output and Tool Calling",
+    "topic": "Function and tool calling",
+    "path": "03-Structured-Output-and-Tool-Calling/03-Function-and-tool-calling",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-3-3"
   }
 ]
