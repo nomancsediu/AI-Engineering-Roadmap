@@ -169,5 +169,14 @@
     "topic": "Function and tool calling",
     "path": "03-Structured-Output-and-Tool-Calling/03-Function-and-tool-calling",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-3-3"
+  },
+  {
+    "key": "3-4",
+    "module_index": 3,
+    "topic_index": 4,
+    "module": "Structured Output and Tool Calling",
+    "topic": "Tool schema design",
+    "path": "03-Structured-Output-and-Tool-Calling/04-Tool-schema-design",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-3-4"
   }
 ]
