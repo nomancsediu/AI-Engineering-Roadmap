@@ -178,5 +178,14 @@
     "topic": "Tool schema design",
     "path": "03-Structured-Output-and-Tool-Calling/04-Tool-schema-design",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-3-4"
+  },
+  {
+    "key": "3-5",
+    "module_index": 3,
+    "topic_index": 5,
+    "module": "Structured Output and Tool Calling",
+    "topic": "Error handling and retries",
+    "path": "03-Structured-Output-and-Tool-Calling/05-Error-handling-and-retries",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-3-5"
   }
 ]

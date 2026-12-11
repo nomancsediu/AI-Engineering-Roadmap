@@ -1,8 +1,8 @@
 # Progress
 
-`[#######.......................]` **20 / 85** topics (24%)
+`[#######.......................]` **21 / 85** topics (25%)
 
-**Up next:** Error handling and retries (Structured Output and Tool Calling)
+**Up next:** What are embeddings (Embeddings and Vector Databases)
 
 ## 1. LLM Fundamentals (9 / 9)
 
@@ -30,7 +30,7 @@
 | 6 | Context engineering | [Open](./02-Prompt-and-Context-Engineering/06-Context-engineering/README.md) |
 | 7 | Prompt testing | [Open](./02-Prompt-and-Context-Engineering/07-Prompt-testing/README.md) |
 
-## 3. Structured Output and Tool Calling (4 / 5)
+## 3. Structured Output and Tool Calling (5 / 5)
 
 | # | Topic | Notes |
 |--:|:------|:------|
@@ -38,6 +38,7 @@
 | 2 | Pydantic validation | [Open](./03-Structured-Output-and-Tool-Calling/02-Pydantic-validation/README.md) |
 | 3 | Function and tool calling | [Open](./03-Structured-Output-and-Tool-Calling/03-Function-and-tool-calling/README.md) |
 | 4 | Tool schema design | [Open](./03-Structured-Output-and-Tool-Calling/04-Tool-schema-design/README.md) |
+| 5 | Error handling and retries | [Open](./03-Structured-Output-and-Tool-Calling/05-Error-handling-and-retries/README.md) |
 
 ## 4. Embeddings and Vector Databases (0 / 8)
 
