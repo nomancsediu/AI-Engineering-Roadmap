@@ -187,5 +187,14 @@
     "topic": "Error handling and retries",
     "path": "03-Structured-Output-and-Tool-Calling/05-Error-handling-and-retries",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-3-5"
+  },
+  {
+    "key": "4-1",
+    "module_index": 4,
+    "topic_index": 1,
+    "module": "Embeddings and Vector Databases",
+    "topic": "What are embeddings",
+    "path": "04-Embeddings-and-Vector-Databases/01-What-are-embeddings",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-4-1"
   }
 ]
