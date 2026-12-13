@@ -196,5 +196,14 @@
     "topic": "What are embeddings",
     "path": "04-Embeddings-and-Vector-Databases/01-What-are-embeddings",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-4-1"
+  },
+  {
+    "key": "4-2",
+    "module_index": 4,
+    "topic_index": 2,
+    "module": "Embeddings and Vector Databases",
+    "topic": "Similarity metrics",
+    "path": "04-Embeddings-and-Vector-Databases/02-Similarity-metrics",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-4-2"
   }
 ]
