@@ -1,8 +1,8 @@
 # Progress
 
-`[########......................]` **23 / 85** topics (27%)
+`[########......................]` **24 / 85** topics (28%)
 
-**Up next:** Vector database concepts (Embeddings and Vector Databases)
+**Up next:** FAISS (Embeddings and Vector Databases)
 
 ## 1. LLM Fundamentals (9 / 9)
 
@@ -40,12 +40,13 @@
 | 4 | Tool schema design | [Open](./03-Structured-Output-and-Tool-Calling/04-Tool-schema-design/README.md) |
 | 5 | Error handling and retries | [Open](./03-Structured-Output-and-Tool-Calling/05-Error-handling-and-retries/README.md) |
 
-## 4. Embeddings and Vector Databases (2 / 8)
+## 4. Embeddings and Vector Databases (3 / 8)
 
 | # | Topic | Notes |
 |--:|:------|:------|
 | 1 | What are embeddings | [Open](./04-Embeddings-and-Vector-Databases/01-What-are-embeddings/README.md) |
 | 2 | Similarity metrics | [Open](./04-Embeddings-and-Vector-Databases/02-Similarity-metrics/README.md) |
+| 3 | Vector database concepts | [Open](./04-Embeddings-and-Vector-Databases/03-Vector-database-concepts/README.md) |
 
 ## 5. RAG (0 / 9)
 

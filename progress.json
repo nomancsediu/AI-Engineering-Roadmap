@@ -205,5 +205,14 @@
     "topic": "Similarity metrics",
     "path": "04-Embeddings-and-Vector-Databases/02-Similarity-metrics",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-4-2"
+  },
+  {
+    "key": "4-3",
+    "module_index": 4,
+    "topic_index": 3,
+    "module": "Embeddings and Vector Databases",
+    "topic": "Vector database concepts",
+    "path": "04-Embeddings-and-Vector-Databases/03-Vector-database-concepts",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-4-3"
   }
 ]
