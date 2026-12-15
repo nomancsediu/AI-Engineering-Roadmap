@@ -214,5 +214,14 @@
     "topic": "Vector database concepts",
     "path": "04-Embeddings-and-Vector-Databases/03-Vector-database-concepts",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-4-3"
+  },
+  {
+    "key": "4-4",
+    "module_index": 4,
+    "topic_index": 4,
+    "module": "Embeddings and Vector Databases",
+    "topic": "FAISS",
+    "path": "04-Embeddings-and-Vector-Databases/04-FAISS",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-4-4"
   }
 ]
