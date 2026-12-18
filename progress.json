@@ -241,5 +241,14 @@
     "topic": "ANN indexes and HNSW",
     "path": "04-Embeddings-and-Vector-Databases/06-ANN-indexes-and-HNSW",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-4-6"
+  },
+  {
+    "key": "4-7",
+    "module_index": 4,
+    "topic_index": 7,
+    "module": "Embeddings and Vector Databases",
+    "topic": "pgvector",
+    "path": "04-Embeddings-and-Vector-Databases/07-pgvector",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-4-7"
   }
 ]

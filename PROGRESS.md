@@ -1,8 +1,8 @@
 # Progress
 
-`[#########.....................]` **27 / 85** topics (32%)
+`[#########.....................]` **28 / 85** topics (33%)
 
-**Up next:** pgvector (Embeddings and Vector Databases)
+**Up next:** Semantic search (Embeddings and Vector Databases)
 
 ## 1. LLM Fundamentals (9 / 9)
 
@@ -40,7 +40,7 @@
 | 4 | Tool schema design | [Open](./03-Structured-Output-and-Tool-Calling/04-Tool-schema-design/README.md) |
 | 5 | Error handling and retries | [Open](./03-Structured-Output-and-Tool-Calling/05-Error-handling-and-retries/README.md) |
 
-## 4. Embeddings and Vector Databases (6 / 8)
+## 4. Embeddings and Vector Databases (7 / 8)
 
 | # | Topic | Notes |
 |--:|:------|:------|
@@ -50,6 +50,7 @@
 | 4 | FAISS | [Open](./04-Embeddings-and-Vector-Databases/04-FAISS/README.md) |
 | 5 | Chroma | [Open](./04-Embeddings-and-Vector-Databases/05-Chroma/README.md) |
 | 6 | ANN indexes and HNSW | [Open](./04-Embeddings-and-Vector-Databases/06-ANN-indexes-and-HNSW/README.md) |
+| 7 | pgvector | [Open](./04-Embeddings-and-Vector-Databases/07-pgvector/README.md) |
 
 ## 5. RAG (0 / 9)
 
