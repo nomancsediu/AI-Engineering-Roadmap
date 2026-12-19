@@ -250,5 +250,14 @@
     "topic": "pgvector",
     "path": "04-Embeddings-and-Vector-Databases/07-pgvector",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-4-7"
+  },
+  {
+    "key": "4-8",
+    "module_index": 4,
+    "topic_index": 8,
+    "module": "Embeddings and Vector Databases",
+    "topic": "Semantic search",
+    "path": "04-Embeddings-and-Vector-Databases/08-Semantic-search",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-4-8"
   }
 ]
