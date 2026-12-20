@@ -259,5 +259,14 @@
     "topic": "Semantic search",
     "path": "04-Embeddings-and-Vector-Databases/08-Semantic-search",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-4-8"
+  },
+  {
+    "key": "5-1",
+    "module_index": 5,
+    "topic_index": 1,
+    "module": "RAG",
+    "topic": "RAG overview",
+    "path": "05-RAG/01-RAG-overview",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-5-1"
   }
 ]
