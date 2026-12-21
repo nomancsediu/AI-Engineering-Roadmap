@@ -268,5 +268,14 @@
     "topic": "RAG overview",
     "path": "05-RAG/01-RAG-overview",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-5-1"
+  },
+  {
+    "key": "5-2",
+    "module_index": 5,
+    "topic_index": 2,
+    "module": "RAG",
+    "topic": "Document loading and parsing",
+    "path": "05-RAG/02-Document-loading-and-parsing",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-5-2"
   }
 ]

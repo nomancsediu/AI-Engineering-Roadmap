@@ -1,8 +1,8 @@
 # Progress
 
-`[##########....................]` **30 / 85** topics (35%)
+`[##########....................]` **31 / 85** topics (36%)
 
-**Up next:** Document loading and parsing (RAG)
+**Up next:** Chunking strategies (RAG)
 
 ## 1. LLM Fundamentals (9 / 9)
 
@@ -53,11 +53,12 @@
 | 7 | pgvector | [Open](./04-Embeddings-and-Vector-Databases/07-pgvector/README.md) |
 | 8 | Semantic search | [Open](./04-Embeddings-and-Vector-Databases/08-Semantic-search/README.md) |
 
-## 5. RAG (1 / 9)
+## 5. RAG (2 / 9)
 
 | # | Topic | Notes |
 |--:|:------|:------|
 | 1 | RAG overview | [Open](./05-RAG/01-RAG-overview/README.md) |
+| 2 | Document loading and parsing | [Open](./05-RAG/02-Document-loading-and-parsing/README.md) |
 
 ## 6. RAG Evaluation (0 / 5)
 
