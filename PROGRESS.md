@@ -1,8 +1,8 @@
 # Progress
 
-`[###########...................]` **32 / 85** topics (38%)
+`[###########...................]` **33 / 85** topics (39%)
 
-**Up next:** Retrieval strategies (RAG)
+**Up next:** Hybrid search (RAG)
 
 ## 1. LLM Fundamentals (9 / 9)
 
@@ -53,13 +53,14 @@
 | 7 | pgvector | [Open](./04-Embeddings-and-Vector-Databases/07-pgvector/README.md) |
 | 8 | Semantic search | [Open](./04-Embeddings-and-Vector-Databases/08-Semantic-search/README.md) |
 
-## 5. RAG (3 / 9)
+## 5. RAG (4 / 9)
 
 | # | Topic | Notes |
 |--:|:------|:------|
 | 1 | RAG overview | [Open](./05-RAG/01-RAG-overview/README.md) |
 | 2 | Document loading and parsing | [Open](./05-RAG/02-Document-loading-and-parsing/README.md) |
 | 3 | Chunking strategies | [Open](./05-RAG/03-Chunking-strategies/README.md) |
+| 4 | Retrieval strategies | [Open](./05-RAG/04-Retrieval-strategies/README.md) |
 
 ## 6. RAG Evaluation (0 / 5)
 
