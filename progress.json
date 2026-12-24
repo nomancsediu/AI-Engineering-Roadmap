@@ -295,5 +295,14 @@
     "topic": "Retrieval strategies",
     "path": "05-RAG/04-Retrieval-strategies",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-5-4"
+  },
+  {
+    "key": "5-5",
+    "module_index": 5,
+    "topic_index": 5,
+    "module": "RAG",
+    "topic": "Hybrid search",
+    "path": "05-RAG/05-Hybrid-search",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-5-5"
   }
 ]
