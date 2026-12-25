@@ -304,5 +304,14 @@
     "topic": "Hybrid search",
     "path": "05-RAG/05-Hybrid-search",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-5-5"
+  },
+  {
+    "key": "5-6",
+    "module_index": 5,
+    "topic_index": 6,
+    "module": "RAG",
+    "topic": "Reranking",
+    "path": "05-RAG/06-Reranking",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-5-6"
   }
 ]

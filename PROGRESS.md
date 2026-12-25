@@ -1,8 +1,8 @@
 # Progress
 
-`[############..................]` **34 / 85** topics (40%)
+`[############..................]` **35 / 85** topics (41%)
 
-**Up next:** Reranking (RAG)
+**Up next:** Query rewriting (RAG)
 
 ## 1. LLM Fundamentals (9 / 9)
 
@@ -53,7 +53,7 @@
 | 7 | pgvector | [Open](./04-Embeddings-and-Vector-Databases/07-pgvector/README.md) |
 | 8 | Semantic search | [Open](./04-Embeddings-and-Vector-Databases/08-Semantic-search/README.md) |
 
-## 5. RAG (5 / 9)
+## 5. RAG (6 / 9)
 
 | # | Topic | Notes |
 |--:|:------|:------|
@@ -62,6 +62,7 @@
 | 3 | Chunking strategies | [Open](./05-RAG/03-Chunking-strategies/README.md) |
 | 4 | Retrieval strategies | [Open](./05-RAG/04-Retrieval-strategies/README.md) |
 | 5 | Hybrid search | [Open](./05-RAG/05-Hybrid-search/README.md) |
+| 6 | Reranking | [Open](./05-RAG/06-Reranking/README.md) |
 
 ## 6. RAG Evaluation (0 / 5)
 
