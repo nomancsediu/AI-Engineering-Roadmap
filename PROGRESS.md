@@ -1,8 +1,8 @@
 # Progress
 
-`[############..................]` **36 / 85** topics (42%)
+`[#############.................]` **37 / 85** topics (44%)
 
-**Up next:** Build a RAG pipeline (RAG)
+**Up next:** Advanced RAG patterns (RAG)
 
 ## 1. LLM Fundamentals (9 / 9)
 
@@ -53,7 +53,7 @@
 | 7 | pgvector | [Open](./04-Embeddings-and-Vector-Databases/07-pgvector/README.md) |
 | 8 | Semantic search | [Open](./04-Embeddings-and-Vector-Databases/08-Semantic-search/README.md) |
 
-## 5. RAG (7 / 9)
+## 5. RAG (8 / 9)
 
 | # | Topic | Notes |
 |--:|:------|:------|
@@ -64,6 +64,7 @@
 | 5 | Hybrid search | [Open](./05-RAG/05-Hybrid-search/README.md) |
 | 6 | Reranking | [Open](./05-RAG/06-Reranking/README.md) |
 | 7 | Query rewriting | [Open](./05-RAG/07-Query-rewriting/README.md) |
+| 8 | Build a RAG pipeline | [Open](./05-RAG/08-Build-a-RAG-pipeline/README.md) |
 
 ## 6. RAG Evaluation (0 / 5)
 

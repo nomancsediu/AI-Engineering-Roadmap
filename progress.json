@@ -322,5 +322,14 @@
     "topic": "Query rewriting",
     "path": "05-RAG/07-Query-rewriting",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-5-7"
+  },
+  {
+    "key": "5-8",
+    "module_index": 5,
+    "topic_index": 8,
+    "module": "RAG",
+    "topic": "Build a RAG pipeline",
+    "path": "05-RAG/08-Build-a-RAG-pipeline",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-5-8"
   }
 ]
