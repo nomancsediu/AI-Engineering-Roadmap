@@ -331,5 +331,14 @@
     "topic": "Build a RAG pipeline",
     "path": "05-RAG/08-Build-a-RAG-pipeline",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-5-8"
+  },
+  {
+    "key": "5-9",
+    "module_index": 5,
+    "topic_index": 9,
+    "module": "RAG",
+    "topic": "Advanced RAG patterns",
+    "path": "05-RAG/09-Advanced-RAG-patterns",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-5-9"
   }
 ]
