@@ -1,8 +1,8 @@
 # Progress
 
-`[#############.................]` **38 / 85** topics (45%)
+`[#############.................]` **39 / 85** topics (46%)
 
-**Up next:** Retrieval metrics (RAG Evaluation)
+**Up next:** Faithfulness and answer relevance (RAG Evaluation)
 
 ## 1. LLM Fundamentals (9 / 9)
 
@@ -67,9 +67,11 @@
 | 8 | Build a RAG pipeline | [Open](./05-RAG/08-Build-a-RAG-pipeline/README.md) |
 | 9 | Advanced RAG patterns | [Open](./05-RAG/09-Advanced-RAG-patterns/README.md) |
 
-## 6. RAG Evaluation (0 / 5)
+## 6. RAG Evaluation (1 / 5)
 
-_Coming soon..._
+| # | Topic | Notes |
+|--:|:------|:------|
+| 1 | Retrieval metrics | [Open](./06-RAG-Evaluation/01-Retrieval-metrics/README.md) |
 
 ## 7. Agents, MCP and Memory (0 / 9)
 

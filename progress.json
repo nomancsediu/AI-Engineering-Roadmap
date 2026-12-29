@@ -340,5 +340,14 @@
     "topic": "Advanced RAG patterns",
     "path": "05-RAG/09-Advanced-RAG-patterns",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-5-9"
+  },
+  {
+    "key": "6-1",
+    "module_index": 6,
+    "topic_index": 1,
+    "module": "RAG Evaluation",
+    "topic": "Retrieval metrics",
+    "path": "06-RAG-Evaluation/01-Retrieval-metrics",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-6-1"
   }
 ]
