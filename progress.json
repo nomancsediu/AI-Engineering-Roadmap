@@ -349,5 +349,14 @@
     "topic": "Retrieval metrics",
     "path": "06-RAG-Evaluation/01-Retrieval-metrics",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-6-1"
+  },
+  {
+    "key": "6-2",
+    "module_index": 6,
+    "topic_index": 2,
+    "module": "RAG Evaluation",
+    "topic": "Faithfulness and answer relevance",
+    "path": "06-RAG-Evaluation/02-Faithfulness-and-answer-relevance",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-6-2"
   }
 ]
