@@ -1,8 +1,8 @@
 # Progress
 
-`[##############................]` **40 / 85** topics (47%)
+`[##############................]` **41 / 85** topics (48%)
 
-**Up next:** Building a test set (RAG Evaluation)
+**Up next:** LLM-as-judge (RAG Evaluation)
 
 ## 1. LLM Fundamentals (9 / 9)
 
@@ -67,12 +67,13 @@
 | 8 | Build a RAG pipeline | [Open](./05-RAG/08-Build-a-RAG-pipeline/README.md) |
 | 9 | Advanced RAG patterns | [Open](./05-RAG/09-Advanced-RAG-patterns/README.md) |
 
-## 6. RAG Evaluation (2 / 5)
+## 6. RAG Evaluation (3 / 5)
 
 | # | Topic | Notes |
 |--:|:------|:------|
 | 1 | Retrieval metrics | [Open](./06-RAG-Evaluation/01-Retrieval-metrics/README.md) |
 | 2 | Faithfulness and answer relevance | [Open](./06-RAG-Evaluation/02-Faithfulness-and-answer-relevance/README.md) |
+| 3 | Building a test set | [Open](./06-RAG-Evaluation/03-Building-a-test-set/README.md) |
 
 ## 7. Agents, MCP and Memory (0 / 9)
 

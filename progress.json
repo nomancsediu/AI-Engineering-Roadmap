@@ -358,5 +358,14 @@
     "topic": "Faithfulness and answer relevance",
     "path": "06-RAG-Evaluation/02-Faithfulness-and-answer-relevance",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-6-2"
+  },
+  {
+    "key": "6-3",
+    "module_index": 6,
+    "topic_index": 3,
+    "module": "RAG Evaluation",
+    "topic": "Building a test set",
+    "path": "06-RAG-Evaluation/03-Building-a-test-set",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-6-3"
   }
 ]
