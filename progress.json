@@ -367,5 +367,14 @@
     "topic": "Building a test set",
     "path": "06-RAG-Evaluation/03-Building-a-test-set",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-6-3"
+  },
+  {
+    "key": "6-4",
+    "module_index": 6,
+    "topic_index": 4,
+    "module": "RAG Evaluation",
+    "topic": "LLM-as-judge",
+    "path": "06-RAG-Evaluation/04-LLM-as-judge",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-6-4"
   }
 ]
