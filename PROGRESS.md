@@ -1,8 +1,8 @@
 # Progress
 
-`[##############................]` **42 / 85** topics (49%)
+`[###############...............]` **43 / 85** topics (51%)
 
-**Up next:** Evaluation pipeline (RAG Evaluation)
+**Up next:** What is an AI agent (Agents, MCP and Memory)
 
 ## 1. LLM Fundamentals (9 / 9)
 
@@ -67,7 +67,7 @@
 | 8 | Build a RAG pipeline | [Open](./05-RAG/08-Build-a-RAG-pipeline/README.md) |
 | 9 | Advanced RAG patterns | [Open](./05-RAG/09-Advanced-RAG-patterns/README.md) |
 
-## 6. RAG Evaluation (4 / 5)
+## 6. RAG Evaluation (5 / 5)
 
 | # | Topic | Notes |
 |--:|:------|:------|
@@ -75,6 +75,7 @@
 | 2 | Faithfulness and answer relevance | [Open](./06-RAG-Evaluation/02-Faithfulness-and-answer-relevance/README.md) |
 | 3 | Building a test set | [Open](./06-RAG-Evaluation/03-Building-a-test-set/README.md) |
 | 4 | LLM-as-judge | [Open](./06-RAG-Evaluation/04-LLM-as-judge/README.md) |
+| 5 | Evaluation pipeline | [Open](./06-RAG-Evaluation/05-Evaluation-pipeline/README.md) |
 
 ## 7. Agents, MCP and Memory (0 / 9)
 

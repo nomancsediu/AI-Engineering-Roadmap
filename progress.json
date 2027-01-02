@@ -376,5 +376,14 @@
     "topic": "LLM-as-judge",
     "path": "06-RAG-Evaluation/04-LLM-as-judge",
     "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-6-4"
+  },
+  {
+    "key": "6-5",
+    "module_index": 6,
+    "topic_index": 5,
+    "module": "RAG Evaluation",
+    "topic": "Evaluation pipeline",
+    "path": "06-RAG-Evaluation/05-Evaluation-pipeline",
+    "video_url": "https://github.com/nomancsediu/AI-Engineering-Roadmap/releases/tag/video-6-5"
   }
 ]
